@@ -38,15 +38,6 @@ This project is a Mobile Application designed to control and monitor a Greenhous
 - **Firebase Authentication**: Secure login using email and password.
 - **Firebase Cloud Messaging**: Notifications for IoT alerts (e.g., smoke detected, soil moisture levels).
 
-## Technologies Used
-- **Flutter**: For mobile application development.
-- **Firebase**: Realtime Database, Authentication, Cloud Messaging.
-- **ESP8266**: Microcontroller for IoT.
-- **Flask**: Backend server for hosting machine learning models.
-- **Replit**: For running Flask code.
-- **Provider**: State management in Flutter.
-- **APIs**: Weather API, News API.
-
 ## Installation and Setup
 
 ### Firebase Setup
@@ -95,22 +86,7 @@ Here are some screenshots of the application
 ### This is the structure of Firebase realtime database
 <img src="https://github.com/s4rath/smart_farming/assets/83325357/b2968c31-7f73-4cc6-b251-b33bdcf6dfcd" alt="Firebase Realtime Database" width="500"/>
 
-### This is our Green House Miniature Structure
-
-<img src="https://github.com/s4rath/smart_farming/assets/83325357/e6104e79-a141-4c35-bb89-d26a150098bb" alt="Green House Miniature Structure" width="500"/>
 
 
 
-## Contributors
-- **Sarath Sreedhar J** - B.Tech Information Technology, 2024
-- **Shegin Ismail A P** - B.Tech Information Technology, 2024
-- **Vishnu C N** - B.Tech Information Technology, 2024
-- **Maheswari S M** - B.Tech Information Technology, 2024
-
-## Guides 
-- **Dr. Deepthi Saseedharan**
-- **Prof. Rejin R**
-
-## License
-This project is licensed under the Creative Commons Legal Code.
 
